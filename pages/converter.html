@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body id="converter-page">
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">JS Mini Projects</a>
+      <div class="nav-links">
+        <a href="../index.html">Home (Tip & Tax Calculator)</a>
+        <a href="converter.html">Temperature Converter</a>
+        <a href="user_card.html">User Card Generator</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>Temperature Converter</h1>
+
+      <label>Temperature</label>
+      <input id="tempInput" type="text" placeholder="Enter a number" />
+
+      <div class="radio-row">
+        <label><input type="radio" name="direction" value="c-to-f" checked /> Celsius → Fahrenheit</label>
+        <label><input type="radio" name="direction" value="f-to-c" /> Fahrenheit → Celsius</label>
+      </div>
+
+      <button id="convertBtn">Convert</button>
+
+      <div id="convResult" class="results"></div>
+    </section>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JS Mini Projects - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="home-page">
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">JS Mini Projects</a>
+      <div class="nav-links">
+        <a href="index.html">Home (Tip & Tax Calculator)</a>
+        <a href="pages/converter.html">Temperature Converter</a>
+        <a href="pages/user_card.html">User Card Generator</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>Tip & Tax Calculator</h1>
+
+      <label>Bill Amount</label>
+      <input id="bill" type="number" placeholder="Enter bill amount" />
+
+      <label>Tax %</label>
+      <input id="tax" type="number" placeholder="Tax percentage" />
+
+      <label>Tip %</label>
+      <input id="tip" type="number" placeholder="Tip percentage" />
+
+      <label>Discount Code</label>
+      <input id="discountCode" type="text" placeholder="Enter discount code (optional)" />
+
+      <button id="calculateBtn">Calculate</button>
+
+      <div id="results" class="results"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>User Card Generator</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body id="usercard-page">
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">JS Mini Projects</a>
+      <div class="nav-links">
+        <a href="../index.html">Home (Tip & Tax Calculator)</a>
+        <a href="converter.html">Temperature Converter</a>
+        <a href="user_card.html">User Card Generator</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>User Card Generator</h1>
+
+      <label>Name</label>
+      <input id="userName" type="text" placeholder="Your name" />
+
+      <label>Age</label>
+      <input id="userAge" type="number" placeholder="Your age" />
+
+      <label>Favorite Language</label>
+      <input id="userLang" type="text" placeholder="e.g., JavaScript" />
+
+      <button id="generateCardBtn">Generate Card</button>
+
+      <div id="cardOutput" class="results"></div>
+    </section>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>
